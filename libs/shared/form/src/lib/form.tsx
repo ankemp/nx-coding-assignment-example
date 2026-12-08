@@ -37,7 +37,7 @@ export function TicketForm(props: TicketFormProps) {
       onSubmit={onSubmit}
       enableReinitialize
     >
-      {({ values, handleChange, setFieldValue, isSubmitting }) => {
+      {({ values, handleChange, isSubmitting }) => {
         const disabled = isLoading || isSubmitting;
 
         return (

@@ -15,9 +15,6 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-env:
-  NX_NO_CLOUD: 'true'
-
 jobs:
   main:
     runs-on: ubuntu-latest
